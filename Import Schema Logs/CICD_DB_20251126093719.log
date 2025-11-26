@@ -1,0 +1,10 @@
+11/26/2025 3:07:19 PM	This log contains information about the import schema operation into project 'CICD_DB' on computer 'VISHAL' by user 'Vishal jain'.
+11/26/2025 3:07:19 PM	Deserializing model
+11/26/2025 3:07:20 PM	Resolving model
+11/26/2025 3:07:21 PM	Visiting imported model for types
+11/26/2025 3:07:22 PM	Scanning project for duplicate elements
+11/26/2025 3:07:22 PM	Finished duplicate element processing
+11/26/2025 3:07:25 PM	Processing extra files
+11/26/2025 3:07:25 PM	Finished importing Data-tier Application file.
+11/26/2025 3:07:25 PM	A summary of the import was saved to the following location: C:\project\CICD\CICD_repo\CICD_repo-1\CICD_DB\Import Schema Logs\CICD_DB_20251126093719.log
+11/26/2025 3:07:25 PM	Click Finish to continue...

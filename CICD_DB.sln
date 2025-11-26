@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "CICD_DB", "CICD_DB.sqlproj", "{D15BA76F-9509-4874-B913-61A501E9FCC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D15BA76F-9509-4874-B913-61A501E9FCC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D15BA76F-9509-4874-B913-61A501E9FCC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D15BA76F-9509-4874-B913-61A501E9FCC5}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{D15BA76F-9509-4874-B913-61A501E9FCC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D15BA76F-9509-4874-B913-61A501E9FCC5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D15BA76F-9509-4874-B913-61A501E9FCC5}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C8F3B1C2-1629-462D-8A9B-CF5F7D9327E9}
+	EndGlobalSection
+EndGlobal
